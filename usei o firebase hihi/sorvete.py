@@ -6,3 +6,5 @@ def sorvete():
     s = s0 + v0*t + (a*t*t)/2
 
     print(f"O resultado é {s}")
+    
+#eu

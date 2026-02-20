@@ -5,3 +5,4 @@ print("divisão", 10 / 3)
 print("Divisão inteira", 10 // 3)
 print("Resto da divisão", 10 % 3)
 print("Potencia", 2**10)
+#eu

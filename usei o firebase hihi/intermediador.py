@@ -9,3 +9,5 @@ elif operacao == "sorvete":
     sorvete()
 else:
     print("aprenda a ler")
+
+#eu

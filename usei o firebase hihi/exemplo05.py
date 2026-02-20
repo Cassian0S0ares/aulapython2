@@ -5,3 +5,5 @@ Nota1 = 40
 print(NOTA1)
 print(nota1)
 print(Nota1)
+
+#eu

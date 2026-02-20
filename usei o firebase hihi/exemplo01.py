@@ -21,3 +21,4 @@ else:
 
 
 print(f"{nome} o restultado da conta é {resultado} {separa}")
+#eu

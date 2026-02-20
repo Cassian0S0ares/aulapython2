@@ -11,3 +11,5 @@ if media >= 5:
     print("aprovado")
 else:
     print("reprovado")
+
+#eu

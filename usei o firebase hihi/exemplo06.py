@@ -5,3 +5,5 @@ def acelera():
     v = v0 + a*t
 
     print(f"O resultado é {v}")
+    
+    #eu
